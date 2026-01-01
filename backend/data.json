@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "title": "Expense Tracker",
+    "stack": "React, Node.js, MongoDB",
+    "description": "A full-stack application for tracking daily expenses with category-wise filtering and visual budget analysis."
+  },
+  {
+    "id": 2,
+    "title": "Customer Onboarding MVP",
+    "stack": "React, Node.js, Express",
+    "description": "A user-friendly MVP designed to streamline the customer onboarding process with a smooth UI and automated backend workflow.",
+    "link": "https://github.com/sammy2904/customer-onboarding-mvp"
+  },
+  {
+    "id": 3,
+    "title": "Bru Coffee",
+    "stack": "HTML, CSS",
+    "description": "A visually aesthetic static website for a coffee brand, focusing on high-quality UI design and responsive layouts."
+  }
+]
